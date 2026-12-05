@@ -8,3 +8,6 @@
   border-radius: 6px;       
   margin-bottom: 16px;      
 } 
+ #result:empty {
+  display: none;
+ }
