@@ -2,7 +2,7 @@
     // 1. Get the name and mark from the input boxes
     var name = document.getElementById("name").value;
     var mark = document.getElementById("mark").value;
- }
+    
  var grade;
 
     if (mark >= 90) {
@@ -18,3 +18,8 @@
     } else {
       grade = "F";
     }
+    document.getElementById("result").innerHTML = name + " received grade " + grade + ".";
+  }
+
+
+
