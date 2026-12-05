@@ -1,3 +1,10 @@
   .container{
     color:rgb(62, 103, 199);
 } 
+ #result {
+  background-color: black;   
+  color: white;              
+  padding: 8px 12px;         
+  border-radius: 6px;       
+  margin-bottom: 16px;      
+} 
