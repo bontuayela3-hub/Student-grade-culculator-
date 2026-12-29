@@ -7,6 +7,10 @@
         showMessage("Please enter the student name.", true);
         return;
     }
+if (hasEmptyMark()) {
+        showMessage("Please enter all three marks.", true);
+        return;
+    }
 
 
 
