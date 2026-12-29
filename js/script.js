@@ -144,7 +144,13 @@ function createDeleteButton(student) {
     button.onclick = () => deleteStudent(student);
     return button;
 }
-
+// Remove every student after asking first
+function clearAll() {
+    if (!confirm("Delete all students?")) return;
+    students = [];
+    saveStudents();
+    displayStudents();
+}
 
 
   
