@@ -53,6 +53,10 @@ function getAverage(marks) {
     return getTotal(marks) / marks.length;
 }
 
+// Keep at most two decimal places
+function roundMark(value) {
+    return Math.round(value * 100) / 100;
+}
 
 
 
