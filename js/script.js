@@ -34,7 +34,15 @@ var grade;
     addStudent(name, mark, grade);
     clearForm();
 }
+// Read one mark as a number
+function readMark(id) {
+    return Number(document.getElementById(id).value);
+}
 
+// Read the marks of all three subjects
+function readMarks() {
+    return [readMark("mark1"), readMark("mark2"), readMark("mark3")];
+}
 
 
 
