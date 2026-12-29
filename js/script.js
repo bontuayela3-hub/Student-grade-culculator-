@@ -102,6 +102,13 @@ function displayStudents() {
         row.insertCell().appendChild(createDeleteButton(student));
     });
 }
+// Add a student and redraw the table
+function addStudent(name, average, grade) {
+    students.push({ name: name, average: roundMark(average), grade: grade, status: getStatus(average) });
+    saveStudents();
+    displayStudents();
+}
+
 
 
   
