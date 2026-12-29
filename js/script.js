@@ -43,7 +43,10 @@ function readMark(id) {
 function readMarks() {
     return [readMark("mark1"), readMark("mark2"), readMark("mark3")];
 }
-
+// Add the marks together
+function getTotal(marks) {
+    return marks.reduce((sum, mark) => sum + mark, 0);
+}
 
 
 
