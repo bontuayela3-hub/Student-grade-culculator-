@@ -113,7 +113,14 @@ function addStudent(name, average, grade) {
 function clearForm() {
     ["name", "mark1", "mark2", "mark3"].forEach(id => document.getElementById(id).value = "");
     document.getElementById("name").focus();
-}a
+}
+
+
+// Keep the list after a page refresh
+function saveStudents() {
+    localStorage.setItem("students", JSON.stringify(students));
+}
+
 
 
 
