@@ -51,3 +51,8 @@ td {
 #summary {
     font-weight: 600;
 }
+@media (max-width: 480px) {
+    .input-group-text {
+        width: 100%;
+    }
+}
