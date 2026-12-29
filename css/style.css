@@ -17,3 +17,6 @@
  .pass {
     color: #146c43;
 }
+.fail {
+    color: #b02a37;
+}
