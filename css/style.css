@@ -39,3 +39,15 @@ h1 {
 table {
     background-color: white;
 }
+
+td,
+th {
+    vertical-align: middle;
+}
+td {
+    overflow-wrap: anywhere;
+}
+
+#summary {
+    font-weight: 600;
+}
