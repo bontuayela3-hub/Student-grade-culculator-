@@ -4,28 +4,28 @@ A simple and interactive Student Grade Calculator designed to help users calcula
 
 🚀 Features
 
- Grade Calculation: Calculate student grades based on entered scores.
+  Grade Calculation: Calculate student grades based on entered scores.
 
-Grade History: View previously calculated student grade records.
+  Grade History: View previously calculated student grade records.
 
-Clear History: Clear saved grade records when needed.
+  Clear History: Clear saved grade records when needed.
 
-Reset Form: Reset the grade-entry form to enter new information.
+  Reset Form: Reset the grade-entry form to enter new information.
+ 
+  Keyboard Controls: Interact with the application using keyboard shortcuts.
 
-Keyboard Controls: Interact with the application using keyboard shortcuts.
+  Dark and Light Mode: Switch between different visual themes.
 
-Dark and Light Mode: Switch between different visual themes.
+  Responsive Design: Access the application on different screen sizes.
 
-Responsive Design: Access the application on different screen sizes.
-
-User-Friendly Interface: Simple and intuitive design.
+  User-Friendly Interface: Simple and intuitive design.
 
 🛠️ Technologies Used
 
-HTML5 – Structure of the application.
+   HTML5 – Structure of the application.
+ 
+   CSS3 – Styling and responsive layout.
 
-CSS3 – Styling and responsive layout.
+   JavaScript – Application functionality and grade calculations.
 
-JavaScript – Application functionality and grade calculations.
-
-Local Storage – Persisting relevant application data.
+   Local Storage – Persisting relevant application data.
