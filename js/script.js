@@ -3,7 +3,12 @@
     var name = document.getElementById("name").value.trim();
     var mark = getAverage(readMarks());
     
- 
+  if (name === "") {
+        showMessage("Please enter the student name.", true);
+        return;
+    }
 
 
 
+
+  }
