@@ -11,6 +11,10 @@ if (hasEmptyMark()) {
         showMessage("Please enter all three marks.", true);
         return;
     }
+if (!readMarks().every(isValidMark)) {
+        showMessage("Marks must be from 0 to 100.", true);
+        return;
+    }
 
 
 
