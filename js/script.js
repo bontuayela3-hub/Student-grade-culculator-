@@ -79,6 +79,14 @@ function isValidMark(mark) {
     return mark >= 0 && mark <= 100;
 }
 
+// Every calculated student is kept here
+var students = [];
+
+// Add one text cell to a table row
+function addCell(row, value) {
+    row.insertCell().textContent = value;
+}
+
 
 
 
