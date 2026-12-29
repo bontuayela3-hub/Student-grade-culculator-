@@ -34,9 +34,58 @@ var grade;
     addStudent(name, mark, grade);
     clearForm();
 }
+// Read one mark as a number
+function readMark(id) {
+    return Number(document.getElementById(id).value);
+}
 
+// Read the marks of all three subjects
+function readMarks() {
+    return [readMark("mark1"), readMark("mark2"), readMark("mark3")];
+}
+// Add the marks together
+function getTotal(marks) {
+    return marks.reduce((sum, mark) => sum + mark, 0);
+}
 
+// Average of the marks
+function getAverage(marks) {
+    return getTotal(marks) / marks.length;
+}
 
+// Keep at most two decimal places
+function roundMark(value) {
+    return Math.round(value * 100) / 100;
+}
+// 50 and above is a pass
+function getStatus(average) {
+    return average >= 50 ? "Pass" : "Fail";
+}
+
+// Show a message in the result box
+function showMessage(text, isError) {
+    var result = document.getElementById("result");
+    result.textContent = text;
+    result.classList.toggle("error", isError);
+}
+
+// True when any mark box is empty
+function hasEmptyMark() {
+    return ["mark1", "mark2", "mark3"].some(id => document.getElementById(id).value === "");
+}
+
+// Marks must be between 0 and 100
+function isValidMark(mark) {
+    return mark >= 0 && mark <= 100;
+}
+
+// Every calculated student is kept here
+var students = [];
+
+// Add one text cell to a table row
+function addCell(row, value) {
+    row.insertCell().textContent = value;
+}
 
 
 
