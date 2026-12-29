@@ -19,3 +19,13 @@ Dark and Light Mode: Switch between different visual themes.
 Responsive Design: Access the application on different screen sizes.
 
 User-Friendly Interface: Simple and intuitive design.
+
+🛠️ Technologies Used
+
+HTML5 – Structure of the application.
+
+CSS3 – Styling and responsive layout.
+
+JavaScript – Application functionality and grade calculations.
+
+Local Storage – Persisting relevant application data.
