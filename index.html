@@ -3,24 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Calculate and record student grades">
     <title>Student Grade Calculator</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js"></script>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.rtl.min.css" integrity="sha384-gXt9imSW0VcJVHezoNQsP+TNrjYXoGcrqBZJpry9zJt8PCQjobwmhMGaDHTASo9N" crossorigin="anonymous">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
     <div class="container">
     <h1>Student Grade Calculator</h1>
     <div class="input-group mb-3">
         <span class="input-group-text">Student Name</span>
-     <input class="form-control" type="text" id="name" placeholder="Enter name">
+     <input class="form-control" type="text" id="name" placeholder="Enter name" autofocus>
     </div>
      <div class="input-group mb-3">
-        <span class="input-group-text">Mark</span>
-     <input class="form-control" type="text" id="mark" placeholder="70">
+        <span class="input-group-text">Subject 1</span>
+     <input class="form-control" type="number" id="mark1" min="0" max="100" placeholder="70">
      </div>
-     <div id="result"></div>
+    <div class="input-group mb-3">
+        <span class="input-group-text">Subject 2</span>
+        <input class="form-control" type="number" id="mark2" min="0" max="100" placeholder="80">
+    </div>
+    <div class="input-group mb-3">
+        <span class="input-group-text">Subject 3</span>
+        <input class="form-control" type="number" id="mark3" min="0" max="100" placeholder="78">
+    </div>
+     <div id="result" aria-live="polite"></div>
      <button class="btn btn-primary" onclick="calculateGrade()">Calculate Grade</button>
 
+    <h2 class="mt-4">Student List</h2>
+    <button class="btn btn-outline-danger btn-sm mb-2" onclick="clearAll()">Clear All</button>
+    <input class="form-control mb-2" type="search" id="search" placeholder="Search by name" aria-label="Search by name">
+    <p id="summary"></p>
+    <div class="table-responsive">
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Student</th>
+                <th>Average</th>
+                <th>Grade</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="studentList"></tbody>
+    </table>
+    </div>
+    </div>
 </body>
 </html>
