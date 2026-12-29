@@ -57,7 +57,10 @@ function getAverage(marks) {
 function roundMark(value) {
     return Math.round(value * 100) / 100;
 }
-
+// 50 and above is a pass
+function getStatus(average) {
+    return average >= 50 ? "Pass" : "Fail";
+}
 
 
 
