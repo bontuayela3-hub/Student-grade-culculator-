@@ -109,6 +109,12 @@ function addStudent(name, average, grade) {
     displayStudents();
 }
 
+// Empty the input boxes
+function clearForm() {
+    ["name", "mark1", "mark2", "mark3"].forEach(id => document.getElementById(id).value = "");
+    document.getElementById("name").focus();
+}a
+
 
 
   
