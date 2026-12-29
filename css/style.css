@@ -3,11 +3,14 @@
 } 
  #result {
   background-color: black;   
-  color: white;              
+  color: rgb(72, 38, 38);              
   padding: 8px 12px;         
   border-radius: 6px;       
   margin-bottom: 16px;      
 } 
  #result:empty {
   display: none;
+ }
+ #result.error {
+    background-color: #b02a37;
  }
