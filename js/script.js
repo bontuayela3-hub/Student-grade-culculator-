@@ -158,6 +158,12 @@ function getMatches() {
     return students.filter(student => student.name.toLowerCase().includes(text));
 }
 
+document.getElementById("search").addEventListener("input", displayStudents);
+
+// Number of students who passed
+function countPassed() {
+    return students.filter(student => student.status === "Pass").length;
+}
 
 
   
