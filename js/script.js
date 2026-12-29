@@ -30,9 +30,15 @@ var grade;
     } else {
       grade = "F";
     }
+     showMessage(name + " received grade " + grade + ". Average: " + roundMark(mark) + ", Status: " + getStatus(mark), false);
+    addStudent(name, mark, grade);
+    clearForm();
+}
 
 
 
 
 
-  }
+
+
+  
