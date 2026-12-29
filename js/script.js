@@ -87,7 +87,21 @@ function addCell(row, value) {
     row.insertCell().textContent = value;
 }
 
-
+// Draw the table from the students array
+function displayStudents() {
+    showSummary();
+    var list = document.getElementById("studentList");
+    list.innerHTML = "";
+    getMatches().forEach(student => {
+        var row = list.insertRow();
+        addCell(row, student.name);
+        addCell(row, student.average);
+        addCell(row, student.grade);
+        addCell(row, student.status);
+        row.cells[3].className = student.status.toLowerCase();
+        row.insertCell().appendChild(createDeleteButton(student));
+    });
+}
 
 
   
