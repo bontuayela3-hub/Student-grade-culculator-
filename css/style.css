@@ -35,3 +35,7 @@ h1 {
 .input-group-text {
     min-width: 130px;
 }
+
+table {
+    background-color: white;
+}
