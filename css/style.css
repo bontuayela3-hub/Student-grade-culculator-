@@ -20,3 +20,7 @@
 .fail {
     color: #b02a37;
 }
+.container {
+    max-width: 760px;
+}
+
