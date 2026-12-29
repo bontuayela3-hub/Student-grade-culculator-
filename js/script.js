@@ -136,5 +136,15 @@ function deleteStudent(student) {
     displayStudents();
 }
 
+// Build the Delete button for one row
+function createDeleteButton(student) {
+    var button = document.createElement("button");
+    button.textContent = "Delete";
+    button.className = "btn btn-sm btn-outline-danger";
+    button.onclick = () => deleteStudent(student);
+    return button;
+}
+
+
 
   
