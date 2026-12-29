@@ -174,5 +174,11 @@ function getClassAverage() {
     return roundMark(getAverage(students.map(student => student.average)));
 }
 
+// Show totals above the table
+function showSummary() {
+    document.getElementById("summary").textContent =
+        "Students: " + students.length + " | Passed: " + countPassed() + " | Class average: " + getClassAverage();
+}
+
 
   
