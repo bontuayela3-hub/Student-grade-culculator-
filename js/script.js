@@ -152,5 +152,12 @@ function clearAll() {
     displayStudents();
 }
 
+// Students whose name matches the search box
+function getMatches() {
+    var text = document.getElementById("search").value.toLowerCase();
+    return students.filter(student => student.name.toLowerCase().includes(text));
+}
+
+
 
   
