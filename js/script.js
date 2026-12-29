@@ -62,6 +62,14 @@ function getStatus(average) {
     return average >= 50 ? "Pass" : "Fail";
 }
 
+// Show a message in the result box
+function showMessage(text, isError) {
+    var result = document.getElementById("result");
+    result.textContent = text;
+    result.classList.toggle("error", isError);
+}
+
+
 
 
   
