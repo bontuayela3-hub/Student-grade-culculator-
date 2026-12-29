@@ -48,6 +48,11 @@ function getTotal(marks) {
     return marks.reduce((sum, mark) => sum + mark, 0);
 }
 
+// Average of the marks
+function getAverage(marks) {
+    return getTotal(marks) / marks.length;
+}
+
 
 
 
