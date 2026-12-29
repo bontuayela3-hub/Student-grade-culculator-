@@ -180,5 +180,10 @@ function showSummary() {
         "Students: " + students.length + " | Passed: " + countPassed() + " | Class average: " + getClassAverage();
 }
 
+["name", "mark1", "mark2", "mark3"].forEach(id => {
+    document.getElementById(id).addEventListener("keydown", event => {
+        if (event.key === "Enter") calculateGrade();
+    });
+});
 
   
