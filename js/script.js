@@ -15,6 +15,22 @@ if (!readMarks().every(isValidMark)) {
         showMessage("Marks must be from 0 to 100.", true);
         return;
     }
+var grade;
+
+    if (mark >= 90) {
+      grade = "A+";
+    } else if (mark >= 80) {
+      grade = "A";
+    } else if (mark >= 70) {
+      grade = "B";
+    } else if (mark >= 60) {
+      grade = "C";
+    } else if (mark >= 50) {
+      grade = "D";
+    } else {
+      grade = "F";
+    }
+
 
 
 
