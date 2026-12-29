@@ -69,6 +69,16 @@ function showMessage(text, isError) {
     result.classList.toggle("error", isError);
 }
 
+// True when any mark box is empty
+function hasEmptyMark() {
+    return ["mark1", "mark2", "mark3"].some(id => document.getElementById(id).value === "");
+}
+
+// Marks must be between 0 and 100
+function isValidMark(mark) {
+    return mark >= 0 && mark <= 100;
+}
+
 
 
 
