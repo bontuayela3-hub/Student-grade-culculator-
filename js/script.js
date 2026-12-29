@@ -121,7 +121,20 @@ function saveStudents() {
     localStorage.setItem("students", JSON.stringify(students));
 }
 
+// Get the stored list back
+function loadStudents() {
+    students = JSON.parse(localStorage.getItem("students")) || [];
+}
 
+loadStudents();
+displayStudents();
+
+// Remove one student from the list
+function deleteStudent(student) {
+    students.splice(students.indexOf(student), 1);
+    saveStudents();
+    displayStudents();
+}
 
 
   
