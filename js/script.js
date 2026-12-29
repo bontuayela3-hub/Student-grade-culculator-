@@ -163,6 +163,15 @@ document.getElementById("search").addEventListener("input", displayStudents);
 // Number of students who passed
 function countPassed() {
     return students.filter(student => student.status === "Pass").length;
+
+}
+
+
+
+// Average of all student averages
+function getClassAverage() {
+    if (students.length === 0) return 0;
+    return roundMark(getAverage(students.map(student => student.average)));
 }
 
 
