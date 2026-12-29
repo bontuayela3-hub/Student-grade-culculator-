@@ -1,9 +1,21 @@
  function calculateGrade() {
-    // 1. Get the name and mark from the input boxes
-    var name = document.getElementById("name").value;
-    var mark = document.getElementById("mark").value;
+    // 1. Get the name and the average mark
+    var name = document.getElementById("name").value.trim();
+    var mark = getAverage(readMarks());
     
- var grade;
+  if (name === "") {
+        showMessage("Please enter the student name.", true);
+        return;
+    }
+if (hasEmptyMark()) {
+        showMessage("Please enter all three marks.", true);
+        return;
+    }
+if (!readMarks().every(isValidMark)) {
+        showMessage("Marks must be from 0 to 100.", true);
+        return;
+    }
+var grade;
 
     if (mark >= 90) {
       grade = "A+";
@@ -18,8 +30,15 @@
     } else {
       grade = "F";
     }
-    document.getElementById("result").innerHTML = name + " received grade " + grade + ".";
-  }
+     showMessage(name + " received grade " + grade + ". Average: " + roundMark(mark) + ", Status: " + getStatus(mark), false);
+    addStudent(name, mark, grade);
+    clearForm();
+}
 
 
 
+
+
+
+
+  
