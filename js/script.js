@@ -87,7 +87,103 @@ function addCell(row, value) {
     row.insertCell().textContent = value;
 }
 
+// Draw the table from the students array
+function displayStudents() {
+    showSummary();
+    var list = document.getElementById("studentList");
+    list.innerHTML = "";
+    getMatches().forEach(student => {
+        var row = list.insertRow();
+        addCell(row, student.name);
+        addCell(row, student.average);
+        addCell(row, student.grade);
+        addCell(row, student.status);
+        row.cells[3].className = student.status.toLowerCase();
+        row.insertCell().appendChild(createDeleteButton(student));
+    });
+}
+// Add a student and redraw the table
+function addStudent(name, average, grade) {
+    students.push({ name: name, average: roundMark(average), grade: grade, status: getStatus(average) });
+    saveStudents();
+    displayStudents();
+}
+
+// Empty the input boxes
+function clearForm() {
+    ["name", "mark1", "mark2", "mark3"].forEach(id => document.getElementById(id).value = "");
+    document.getElementById("name").focus();
+}
 
 
+// Keep the list after a page refresh
+function saveStudents() {
+    localStorage.setItem("students", JSON.stringify(students));
+}
+
+// Get the stored list back
+function loadStudents() {
+    students = JSON.parse(localStorage.getItem("students")) || [];
+}
+
+loadStudents();
+displayStudents();
+
+// Remove one student from the list
+function deleteStudent(student) {
+    students.splice(students.indexOf(student), 1);
+    saveStudents();
+    displayStudents();
+}
+
+// Build the Delete button for one row
+function createDeleteButton(student) {
+    var button = document.createElement("button");
+    button.textContent = "Delete";
+    button.className = "btn btn-sm btn-outline-danger";
+    button.onclick = () => deleteStudent(student);
+    return button;
+}
+// Remove every student after asking first
+function clearAll() {
+    if (!confirm("Delete all students?")) return;
+    students = [];
+    saveStudents();
+    displayStudents();
+}
+
+// Students whose name matches the search box
+function getMatches() {
+    var text = document.getElementById("search").value.toLowerCase();
+    return students.filter(student => student.name.toLowerCase().includes(text));
+}
+
+document.getElementById("search").addEventListener("input", displayStudents);
+
+// Number of students who passed
+function countPassed() {
+    return students.filter(student => student.status === "Pass").length;
+
+}
+
+
+
+// Average of all student averages
+function getClassAverage() {
+    if (students.length === 0) return 0;
+    return roundMark(getAverage(students.map(student => student.average)));
+}
+
+// Show totals above the table
+function showSummary() {
+    document.getElementById("summary").textContent =
+        "Students: " + students.length + " | Passed: " + countPassed() + " | Class average: " + getClassAverage();
+}
+
+["name", "mark1", "mark2", "mark3"].forEach(id => {
+    document.getElementById(id).addEventListener("keydown", event => {
+        if (event.key === "Enter") calculateGrade();
+    });
+});
 
   
